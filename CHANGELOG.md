@@ -7,6 +7,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- A Python binary search template: `lower_bound` on a sorted sequence and a `contains` check built on it, with its own checks.
+
 ### Fixed
 
 - The README stack icons load from the icon project's own repository at a fixed commit. The old host refuses every request.
