@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 
 - A Python binary search template: `lower_bound` on a sorted sequence and a `contains` check built on it, with its own checks.
+- The same binary search template in Java: `lowerBound` and `contains` on a sorted array, with its own checks.
 
 ### Fixed
 
